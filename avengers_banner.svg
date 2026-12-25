@@ -1,0 +1,209 @@
+<svg width="1280" height="340" viewBox="0 0 1280 340" fill="none" xmlns="http://w3.org">
+  <defs>
+    <!-- Background & Metallic Gradients -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1280" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+
+    <linearGradient id="silverText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+
+    <radialGradient id="arcGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6"/>
+      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="pantherGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#6b21a8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="strangeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.5"/>
+      <stop offset="70%" stop-color="#b45309" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="hudGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+
+    <filter id="neonCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="neonPurple" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="neonGold" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes arcBreathe {
+      0%, 100% { transform: scale(0.94); opacity: 0.72; }
+      50% { transform: scale(1.07); opacity: 1; }
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinReverse {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes pantherFloat {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      25% { transform: translateY(-6px) rotate(-2deg); }
+      75% { transform: translateY(5px) rotate(2deg); }
+    }
+    @keyframes hammerHover {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes lightningFlash {
+      0%, 18%, 22%, 64%, 68%, 100% { opacity: 0; stroke-dashoffset: 40; }
+      20%, 66% { opacity: 1; stroke-dashoffset: 0; }
+    }
+    @keyframes kineticPulse {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+
+    .arc-core {
+      transform-origin: 130px 170px;
+      animation: arcBreathe 3.2s ease-in-out infinite;
+    }
+    .arc-ring {
+      transform-origin: 130px 170px;
+      animation: spinSlow 16s linear infinite;
+    }
+    .cap-shield {
+      transform-origin: 310px 170px;
+      animation: spinSlow 24s linear infinite;
+    }
+    .mjolnir-group {
+      transform-origin: 965px 170px;
+      animation: hammerHover 3.5s ease-in-out infinite;
+    }
+    .bolt-1 {
+      stroke-dasharray: 40;
+      animation: lightningFlash 2.8s infinite;
+    }
+    .bolt-2 {
+      stroke-dasharray: 40;
+      animation: lightningFlash 2.8s infinite 1.1s;
+    }
+    .panther-move {
+      transform-origin: 1125px 170px;
+      animation: pantherFloat 4s ease-in-out infinite;
+    }
+    .panther-energy {
+      animation: kineticPulse 2.4s ease-in-out infinite;
+    }
+    .strange-outer {
+      transform-origin: 640px 170px;
+      animation: spinSlow 30s linear infinite;
+    }
+    .strange-inner {
+      transform-origin: 640px 170px;
+      animation: spinReverse 20s linear infinite;
+    }
+  </style>
+
+  <!-- Base Canvas & Subtle HUD Grid -->
+  <rect width="1280" height="340" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1280" height="340" rx="16" fill="url(#hudGrid)" opacity="0.55"/>
+  <rect x="1.5" y="1.5" width="1277" height="337" rx="15" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Top & Bottom Stark-Tech Accent Lines -->
+  <path d="M 40 24 L 220 24 L 245 38 L 1035 38 L 1060 24 L 1240 24" stroke="#38bdf8" stroke-width="1.5" opacity="0.5"/>
+  <path d="M 40 316 L 220 316 L 245 302 L 1035 302 L 1060 316 L 1240 316" stroke="#38bdf8" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- DOCTOR STRANGE MANDALA WATERMARK (Behind AKUL) -->
+  <circle cx="640" cy="170" r="135" fill="url(#strangeGlow)" opacity="0.45"/>
+  <g class="strange-outer" opacity="0.28" filter="url(#neonGold)">
+    <circle cx="640" cy="170" r="118" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="10 6"/>
+    <polygon points="640,52 742,229 538,229" stroke="#f59e0b" stroke-width="1.5" fill="none"/>
+    <polygon points="640,288 742,111 538,111" stroke="#f59e0b" stroke-width="1.5" fill="none"/>
+  </g>
+  <g class="strange-inner" opacity="0.32">
+    <rect x="562" y="92" width="156" height="156" stroke="#fbbf24" stroke-width="1.2" fill="none"/>
+    <rect x="562" y="92" width="156" height="156" transform="rotate(45 640 170)" stroke="#fbbf24" stroke-width="1.2" fill="none"/>
+  </g>
+
+  <!-- 1. IRON MAN: BREATHING ARC REACTOR (Left) -->
+  <circle cx="130" cy="170" r="95" fill="url(#arcGlow)"/>
+  <g class="arc-ring">
+    <circle cx="130" cy="170" r="64" stroke="#94a3b8" stroke-width="2" stroke-dasharray="18 8"/>
+    <circle cx="130" cy="170" r="54" stroke="#ef4444" stroke-width="2" stroke-dasharray="30 12" opacity="0.8"/>
+  </g>
+  <g class="arc-core" filter="url(#neonCyan)">
+    <circle cx="130" cy="170" r="44" stroke="#38bdf8" stroke-width="3" fill="#0c4a6e" fill-opacity="0.45"/>
+    <polygon points="130,136 160,188 100,188" stroke="#e0f2fe" stroke-width="2.5" fill="#38bdf8" fill-opacity="0.3"/>
+    <circle cx="130" cy="170" r="15" fill="#e0f2fe"/>
+  </g>
+  <text x="130" y="262" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2">STARK CORE</text>
+
+  <!-- 2. CAPTAIN AMERICA: VIBRANIUM SHIELD (Inner Left) -->
+  <g class="cap-shield">
+    <circle cx="310" cy="170" r="56" stroke="#ef4444" stroke-width="6" fill="none" opacity="0.85"/>
+    <circle cx="310" cy="170" r="46" stroke="#e2e8f0" stroke-width="5" fill="none" opacity="0.9"/>
+    <circle cx="310" cy="170" r="36" stroke="#ef4444" stroke-width="6" fill="none" opacity="0.85"/>
+    <circle cx="310" cy="170" r="26" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1.5"/>
+    <polygon points="310,148 315,163 331,163 318,172 323,187 310,178 297,187 302,172 289,163 305,163" fill="#f8fafc"/>
+  </g>
+  <text x="310" y="262" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2">SENTINEL</text>
+
+  <!-- CENTER HUD BRACKETS & HERO NAME -->
+  <path d="M 435 95 L 415 95 L 415 245 L 435 245" stroke="#38bdf8" stroke-width="2.5" fill="none" filter="url(#neonCyan)"/>
+  <path d="M 845 95 L 865 95 L 865 245 L 845 245" stroke="#38bdf8" stroke-width="2.5" fill="none" filter="url(#neonCyan)"/>
+
+  <text x="640" y="182" text-anchor="middle" fill="url(#silverText)" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="84" font-weight="900" letter-spacing="14" filter="url(#neonCyan)">AKUL</text>
+  <text x="640" y="218" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="4">THE VOLTCODER  •  AVENGERS TECH INITIATIVE</text>
+
+  <!-- 3. THOR: MJOLNIR WITH POPPING LIGHTNING (Inner Right) -->
+  <g class="mjolnir-group">
+    <!-- Hammer Head -->
+    <g transform="rotate(-18 965 160)">
+      <rect x="932" y="132" width="66" height="42" rx="6" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+      <line x1="942" y1="132" x2="942" y2="174" stroke="#94a3b8" stroke-width="1.5"/>
+      <line x1="988" y1="132" x2="988" y2="174" stroke="#94a3b8" stroke-width="1.5"/>
+      <!-- Handle -->
+      <rect x="960" y="174" width="10" height="52" rx="2" fill="#78350f" stroke="#d97706" stroke-width="1.5"/>
+      <path d="M 960 184 L 970 190 M 960 196 L 970 202 M 960 208 L 970 214" stroke="#fbbf24" stroke-width="1.2"/>
+    </g>
+    <!-- Crackling Lightning Bolts -->
+    <polyline class="bolt-1" points="925,145 908,132 918,122 898,108" stroke="#38bdf8" stroke-width="2.5" fill="none" filter="url(#neonCyan)"/>
+    <polyline class="bolt-2" points="1002,135 1018,120 1008,112 1026,96" stroke="#7dd3fc" stroke-width="2.5" fill="none" filter="url(#neonCyan)"/>
+    <polyline class="bolt-1" points="945,122 938,102 950,98 944,82" stroke="#e0f2fe" stroke-width="2" fill="none" filter="url(#neonCyan)"/>
+  </g>
+  <text x="965" y="262" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2">ASGARD</text>
+
+  <!-- 4. BLACK PANTHER: MOVING VIBRANIUM MASK & KINETIC ENERGY (Right) -->
+  <circle cx="1135" cy="170" r="85" fill="url(#pantherGlow)" class="panther-energy"/>
+  <g class="panther-move" filter="url(#neonPurple)">
+    <!-- Ears -->
+    <polygon points="1102,132 1096,104 1118,122" fill="#1e1b4b" stroke="#a855f7" stroke-width="2"/>
+    <polygon points="1108,162 1127,168 1112,174" fill="#e9d5ff"/>
