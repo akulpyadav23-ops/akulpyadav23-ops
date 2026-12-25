@@ -1,66 +1,85 @@
-<img src="assets/banner.svg" width="100%" alt="Akul, the Voltcoder">
+<!-- Animated Marvel Avengers SVG Header -->
+<div align="center">
+  <img src="./avengers_banner.svg" width="100%" alt="Akul Avengers Animated Header" />
+</div>
 
+<!-- Hero Roster Typing Tagline -->
 <p align="center">
-  <img src="./akul_avatar.jpeg" width="150" style="border-radius: 50%;" alt="Akul"><br>
-  <b>CS&amp;E at VVCE, Mysuru · President, Invictors</b><br>
-  Data analytics and UI/UX, told through games and stories.
+  <a href="https://git.io">
+    <img src="https://demolab.com" alt="Marvel Tagline" />
+  </a>
 </p>
 
+<!-- Cohesive Dark Slate & Vibranium Silver Badges -->
 <p align="center">
-  <img src="assets/p1.svg" width="32%" alt="Hackathons: Smart India Hackathon and DataThon 2024">
-  <img src="assets/p2.svg" width="32%" alt="PosterProof, now being built">
-  <img src="assets/p3.svg" width="32%" alt="President of Invictors">
+  <img src="https://shields.io" alt="Iron Man" />
+  <img src="https://shields.io" alt="Captain America" />
+  <img src="https://shields.io" alt="Thor" />
+  <img src="https://shields.io" alt="Black Panther" />
+  <img src="https://shields.io" alt="Doctor Strange" />
 </p>
 
-## 🕹️ Quest: breach the stealth vault
+<br/>
 
-<details>
-<summary><b>Stage 1: the cipher gateway</b></summary>
+<!-- S.H.I.E.L.D. Comic Dossier Card -->
+<table>
+  <tr>
+    <td width="66%">
+      <h3>⚡ S.H.I.E.L.D. Avenger File: Akul, the Voltcoder</h3>
+      <ul>
+        <li><b>🏛️ Avengers Compound:</b> CS&E at VVCE, Mysuru — President, <b>Invictors</b></li>
+        <li><b>🏆 Field Missions:</b> Data AI Thon & hackathons across Bengaluru and Mysuru</li>
+        <li><b>🔮 Current Forge:</b> <i>PosterProof</i> (actively building)</li>
+        <li><b>🎯 Hero Mission:</b> Combining data analytics, IoT hardware, and UI/UX into playable games and visual stories.</li>
+      </ul>
+    </td>
+    <td width="34%" align="center">
+      <img src="./akul_avatar.jpeg" width="205" style="border-radius: 16px; border: 2px solid #38bdf8;" alt="Akul Avatar" />
+    </td>
+  </tr>
+</table>
 
-> A rogue script locked the vault with a Caesar shift (+3). The key is **`LQYLFWRUV`**.
+---
 
-<details><summary>Answer A: <code>INVENTORS</code></summary><p>✕ Access denied. Shift every letter back by 3.</p></details>
+### 🚀 Multiverse Tech Builds
 
-<details><summary>Answer B: <code>INVICTORS</code></summary>
-<p>✦ Gate unlocked. +300 XP</p>
+| Avenger Division | Mission / Project | Briefing |
+| :--- | :--- | :--- |
+| 🦾 **Stark Tech** | **[Final-Override](https://github.com)** | Timed escape-room tech challenge built for Invictors Club (VVCE Mysuru) |
+| 🛡️ **S.H.I.E.L.D. Ops** | **GrocerEase** | Point-of-sale and smart inventory system for retail stores |
+| ⚡ **Asgard Telemetry** | **Corrosion Telemetry Node** | Real-time humidity and surface corrosion alerts on an OLED screen |
+| 🔮 **Sanctum Lab** | **Game Experiments** | Interactive C# game logic and Python automation prototypes |
 
-<details>
-<summary><b>Stage 2: the UX trap</b></summary>
+---
 
-> Users love the design, but 70% quit onboarding because setup feels overwhelming. Your move?
-
-<details><summary>Add a 40-page manual to the first screen</summary><p>✕ Users left in 5 seconds. Try the other move.</p></details>
-
-<details><summary>Turn onboarding into a 3-step visual quest</summary>
-<p>✦ Retention doubled. +500 XP</p>
-
-<details>
-<summary><b>Final boss: claim your loot</b></summary>
-
-> 🏆 **Grand Architect unlocked.**
-> Passcode: `INVICTORS-ZERO-TO-ONE-2026`
-> Email it to akulpyadav23@gmail.com and let's build something.
-
-</details>
-</details>
-</details>
-</details>
-</details>
-
-<p align="center"><a href="https://akulpyadav23-ops.github.io/akulpyadav23-ops/"><b>⚡ Bonus level: play Storm Run ⚡</b></a></p>
-
-## Builds
-
-| Project | In one line |
-| --- | --- |
-| 🏆 [**Final Override**](https://github.com/akulpyadav23-ops/Invictors-finaloverride) | Timed escape-room tech challenge for Invictors |
-| 🛒 **GrocerEase** | Point-of-sale and inventory system for retail stores |
-| ⚡ **Corrosion Telemetry Node** | Humidity and corrosion warnings on an OLED screen |
-| 🎮 **Game experiments** | C# game logic and Python automation |
-
-## Powers
+### 🛡️ Infinity Stones & Tech Arsenal
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cs,js,ts,html,css,mysql,figma,unity,git,github&perline=6" alt="Python, C, C#, JavaScript, TypeScript, HTML, CSS, SQL, Figma, Unity, Git, GitHub"><br>
-  Power BI · Tableau · machine learning
+  <img src="https://skillicons.dev" alt="Tech Arsenal" />
 </p>
+<p align="center">
+  <b>Analytics & Intelligence:</b> Power BI • Tableau • Machine Learning • UI/UX Design
+</p>
+
+---
+
+### 🔥 Avengers Assembly: Contribution Streak
+
+<p align="center">
+  <img src="https://demolab.com" alt="Akul's Marvel Contribution Streak" />
+</p>
+
+---
+
+### 🕹️ Easy Mini-Game: Arc-Reactor Snake (Zero Setup)
+
+Watch the **Arc-Reactor Snake** power through your contribution grid automatically!
+
+<p align="center">
+  <img src="https://githubusercontent.com" alt="Arc-Reactor Contribution Snake" />
+</p>
+
+<!-- Sleek Stark-Tech Footer -->
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
+</div>
